@@ -1,0 +1,11 @@
+kt1:
+  daire_param:
+    ros__parameters:
+      hiz: 1.5
+      yaricap: 1.5
+
+kt2:
+  daire_param:
+    ros__parameters:
+      hiz: 2.5
+      yaricap: 2.0
